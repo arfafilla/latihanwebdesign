@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Bisnis - SweetBite Bakery</title>
+    <style>
+        /* Reset dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Latar belakang halaman dengan warna pink pastel */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5; /* LavenderBlush */
+            color: #4a4a4a;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* Layout Utama Flexbox */
+        .container {
+            display: flex;
+            max-width: 1050px;
+            margin: 0 auto;
+            gap: 30px; /* Jarak antar kolom */
+        }
+
+        /* Desain Kotak (Box) */
+        .box {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 25px rgba(216, 112, 147, 0.15); /* Bayangan bernuansa pink */
+        }
+
+        /* Kolom Kiri: Profil Singkat (1/3 bagian) */
+        .kolom-kiri {
+            flex: 1;
+            border-top: 8px solid #ffb6c1; /* Garis atas LightPink */
+            background-image: linear-gradient(to bottom, #ffffff, #fffafa);
+        }
+
+        /* Kolom Kanan: Isi Utama (2/3 bagian) */
+        .kolom-kanan {
+            flex: 2;
+            border-top: 8px solid #dda0dd; /* Garis atas Plum */
+        }
+
+        /* Pengaturan Tipografi & Heading */
+        h1 {
+            color: #d87093; /* PaleVioletRed */
+            font-size: 28px;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        h2 {
+            color: #c71585; /* MediumVioletRed */
+            font-size: 22px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ffe4e1;
+            padding-bottom: 8px;
+            display: inline-block;
+            width: 100%;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        /* Pengaturan List */
+        ul {
+            list-style-type: none; /* Menghilangkan bullet default */
+            padding-left: 0;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        /* Custom bullet point */
+        ul li::before {
+            content: "🍰";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 14px;
+        }
+
+        .highlight-text {
+            font-weight: bold;
+            color: #db7093;
+        }
+
+        .contact-box {
+            background-color: #fdf5f6;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border-left: 5px solid #d87093;
+        }
+
+        .contact-box p {
+            margin-bottom: 8px;
+            text-align: left;
+        }
+
+        /* Responsif untuk Mobile */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- ================= KOLOM KIRI ================= -->
+        <div class="kolom-kiri box">
+            <!-- Nama Bisnis -->
+            <h1>SweetBite Bakery</h1>
+            
+            <!-- Deskripsi Singkat -->
+            <p><strong>SweetBite Bakery</strong> adalah surga bagi para pecinta makanan manis. Kami menyajikan aneka roti, kue kering, dan *custom cake* berkualitas premium untuk setiap momen spesial Anda.</p>
+            
+            <!-- Produk Utama -->
+            <h2 style="font-size: 18px; margin-top: 15px;">Menu Favorit Kami</h2>
+            <ul>
+                <li>Signature Sourdough Bread</li>
+                <li>Artisan French Croissant</li>
+                <li>Custom Birthday & Wedding Cake</li>
+                <li>Hampers Kue Kering Lebaran/Natal</li>
+            </ul>
+        </div>
+
+        <!-- ================= KOLOM KANAN ================= -->
+        <div class="kolom-kanan box">
+            <!-- Tentang Bisnis -->
+            <h2 style="margin-top: 0;">Cerita Kami</h2>
+            <p>Didirikan dari resep rahasia keluarga sejak tahun 2015, SweetBite Bakery telah berkembang dari dapur kecil di rumah menjadi salah satu toko kue terfavorit di kota. Kami percaya bahwa setiap perayaan berhak mendapatkan kue yang tidak hanya cantik secara visual, tetapi juga lezat di setiap gigitannya.</p>
+
+            <!-- Keunggulan -->
+            <h2>Mengapa Memilih Kami?</h2>
+            <ul>
+                <li><span class="highlight-text">Bahan Baku Premium:</span> Kami hanya menggunakan mentega asli, cokelat Belgia impor, dan tanpa bahan pengawet.</li>
+                <li><span class="highlight-text">Fresh From the Oven:</span> Seluruh roti dan kue dipanggang setiap pagi hari untuk menjamin kelembutan dan kesegarannya.</li>
+                <li><span class="highlight-text">Desain Custom Bebas:</span> Wujudkan desain kue impian Anda bersama tim dekorator kue profesional kami.</li>
+                <li><span class="highlight-text">Pengiriman Aman:</span> Layanan kurir khusus kue yang menjamin pesanan tiba di lokasi acara Anda tanpa rusak.</li>
+            </ul>
+
+            <!-- Kontak -->
+            <h2>Hubungi Kami</h2>
+            <div class="contact-box">
+                <p><strong>🏠 Alamat:</strong> Ruko Sweet Avenue Blok A1, Serpong, Tangerang Selatan</p>
+                <p><strong>📞 WhatsApp Order:</strong> 0899-8877-6655</p>
+                <p><strong>📷 Instagram:</strong> @sweetbite.bakery</p>
+                <p><strong>🌐 Website:</strong> www.sweetbite-bakery.com</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
